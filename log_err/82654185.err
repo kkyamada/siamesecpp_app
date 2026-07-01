@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "pretrain.py", line 21, in <module>
+    torch.cuda.set_device(1)
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torch/cuda/__init__.py", line 314, in set_device
+    torch._C._cuda_setDevice(device)
+RuntimeError: CUDA error: invalid device ordinal
+CUDA kernel errors might be asynchronously reported at some other API call,so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "pretrain.py", line 107, in <module>
+    print(out_ten.size())
+AttributeError: 'list' object has no attribute 'size'

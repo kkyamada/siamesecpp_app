@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/transformers/utils/hub.py", line 398, in cached_file
+    resolved_file = hf_hub_download(
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/huggingface_hub/utils/_validators.py", line 106, in _inner_fn
+    validate_repo_id(arg_value)
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/huggingface_hub/utils/_validators.py", line 154, in validate_repo_id
+    raise HFValidationError(
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '../pretrained_model/prot_bert_bfd/'. Use `repo_type` argument if needed.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "pretrain.py", line 83, in <module>
+    tokenizer = BertTokenizer.from_pretrained('../pretrained_model/prot_bert_bfd/',
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/transformers/tokenization_utils_base.py", line 2010, in from_pretrained
+    resolved_config_file = cached_file(
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/transformers/utils/hub.py", line 462, in cached_file
+    raise EnvironmentError(
+OSError: Incorrect path_or_model_id: '../pretrained_model/prot_bert_bfd/'. Please provide either the path to a local folder or the repo_id of a model on the Hub.

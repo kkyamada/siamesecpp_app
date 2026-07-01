@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "main.py", line 332, in <module>
+    pep2_2vec = torch.tensor(seq2vec[pep2[0]]).to(device)
+KeyError: 'H E A H S T Y W F H G K Y C F N'

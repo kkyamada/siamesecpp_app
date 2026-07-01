@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "predict.py", line 316, in <module>
+    A, B = get_prelabel(test_iter, net)
+  File "predict.py", line 70, in get_prelabel
+    outputs = net.trainModel(x, vec)
+  File "predict.py", line 241, in trainModel
+    output = self.forward(x, pep)
+  File "predict.py", line 237, in forward
+    return self.block1(output)
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torch/nn/modules/container.py", line 139, in forward
+    input = module(input)
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1130, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torch/nn/modules/linear.py", line 114, in forward
+    return F.linear(input, self.weight, self.bias)
+RuntimeError: mat1 and mat2 shapes cannot be multiplied (11x3150 and 3050x2048)

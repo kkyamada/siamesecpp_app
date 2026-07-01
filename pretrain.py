@@ -18,8 +18,9 @@ from transformers import BertModel, BertTokenizer
 import random
 import pandas as pd
 from sklearn.model_selection import train_test_split
-torch.cuda.set_device(1)
-os.environ['CUDA_LAUNCH_BLOCKING'] = '1'
+
+# torch.cuda.set_device(1)
+# os.environ['CUDA_LAUNCH_BLOCKING'] = '1'
 
 
 
@@ -79,17 +80,24 @@ class MyDataSet(Data.Dataset):
 
 
 if __name__ == '__main__':
-    tokenizer = BertTokenizer.from_pretrained('../prot_bert_bfd',
+    tokenizer = BertTokenizer.from_pretrained('../pretrained_models/prot_bert_bfd/',
                                               do_lower_case=False)
-    bert = BertModel.from_pretrained("../prot_bert_bfd")
+    bert = BertModel.from_pretrained("../pretrained_models/prot_bert_bfd/")
 
-    train_data, train_label, train_seq = genData("../train915.csv", 63)
-    test_data, test_label, test_seq = genData("../test915.csv", 63)
+    # train_data, train_label, train_seq = genData("../SiameseCPP/dataset/MLCPP_train.csv", 63)
+    # test_data, test_label, test_seq = genData("../SiameseCPP/dataset/MLCPP_test.csv", 63)
 
-    seq = train_seq + test_seq
+    # seq = train_seq + test_seq
+
+    data_prefix = 'all'
+
+    test_data, test_label, test_seq = genData(f"../SiameseCPP/dataset/{data_prefix}_test.csv", 63)
+    seq = test_seq
+
 #Unsupervised learning
 
     seq2vec = dict()
+    flg = True
     for pep in seq:
         pep_str = "".join(pep)
         pep_text = tokenizer.tokenize(pep_str)
@@ -100,7 +108,13 @@ if __name__ == '__main__':
             out_ten = torch.mean(encoder_layers.last_hidden_state, dim=1)
             out_ten = out_ten.numpy().tolist()
             seq2vec[pep] = out_ten
+            if flg:
+                print(encoder_layers.last_hidden_state.size())
+                print(out_ten)
+                print(pep)
+                flg = False
 
-    with open('../seq2vec_CPP.emb', 'w') as g:
+
+    with open(f'../SiameseCPP/dataset/seq2vec_{data_prefix}.emb', 'w') as g:
         g.write(json.dumps(seq2vec))
 

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "tmp.py", line 3, in <module>
+    saved_model = torch.load('0.pl')
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torch/serialization.py", line 699, in load
+    with _open_file_like(f, 'rb') as opened_file:
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torch/serialization.py", line 230, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torch/serialization.py", line 211, in __init__
+    super(_open_file, self).__init__(open(name, mode))
+FileNotFoundError: [Errno 2] No such file or directory: '0.pl'

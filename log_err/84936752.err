@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "pretrain.py", line 94, in <module>
+    test_data, test_label, test_seq = genData(f"../SiameseCPP/dataset/{data_prefix}_test.csv", 63)
+  File "pretrain.py", line 49, in genData
+    current_pep.append(aa_dict[aa])
+KeyError: '('
+Traceback (most recent call last):
+  File "predict.py", line 152, in <module>
+    test_data, test_label, test_seq = genData(f"../SiameseCPP/dataset/{data_prefix}_test.csv", 63)
+  File "predict.py", line 50, in genData
+    current_pep.append(aa_dict[aa])
+KeyError: '('

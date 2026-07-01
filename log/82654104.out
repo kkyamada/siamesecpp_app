@@ -1,0 +1,56 @@
+Sender: LSF System <lsfadmin@spnode05.hpc.local>
+Subject: Job 82654104: <#!/bin/bash;#BSUB -q gpu2;#BSUB -e ./log_err/;#BSUB -o ./log/;#BSUB -M 16000;#BSUB -gpu "num=1"; module load python/3.11;module load cuda/11.8;source /home/kkyamada/SiameseCPP/.venv/bin/activate; python3 pretrain.py> in cluster <pennhpc> Exited
+
+Job <#!/bin/bash;#BSUB -q gpu2;#BSUB -e ./log_err/;#BSUB -o ./log/;#BSUB -M 16000;#BSUB -gpu "num=1"; module load python/3.11;module load cuda/11.8;source /home/kkyamada/SiameseCPP/.venv/bin/activate; python3 pretrain.py> was submitted from host <node154.hpc.local> by user <kkyamada> in cluster <pennhpc> at Mon May  6 15:18:15 2024
+Job was executed on host(s) <spnode05.hpc.local>, in queue <gpu2>, as user <kkyamada> in cluster <pennhpc> at Mon May  6 15:18:16 2024
+</home/kkyamada> was used as the home directory.
+</home/kkyamada/SiameseCPP> was used as the working directory.
+Started at Mon May  6 15:18:16 2024
+Terminated at Mon May  6 15:18:22 2024
+Results reported at Mon May  6 15:18:22 2024
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+#!/bin/bash
+#BSUB -q gpu2
+#BSUB -e ./log_err/
+#BSUB -o ./log/
+#BSUB -M 16000
+#BSUB -gpu "num=1"
+
+module load python/3.11
+module load cuda/11.8
+source /home/kkyamada/SiameseCPP/.venv/bin/activate
+
+python3 pretrain.py
+
+
+
+
+------------------------------------------------------------
+
+Exited with exit code 1.
+
+Resource usage summary:
+
+    CPU time :                                   5.30 sec.
+    Max Memory :                                 105 MB
+    Average Memory :                             105.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                7
+    Run time :                                   6 sec.
+    Turnaround time :                            7 sec.
+
+The output (if any) follows:
+
+
+
+PS:
+
+Read file <./log_err/> for stderr output of this job.
+

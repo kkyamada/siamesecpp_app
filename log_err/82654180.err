@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "pretrain.py", line 10, in <module>
+    import torchvision
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torchvision/__init__.py", line 5, in <module>
+    from torchvision import datasets
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torchvision/datasets/__init__.py", line 1, in <module>
+    from ._optical_flow import KittiFlow, Sintel, FlyingChairs, FlyingThings3D, HD1K
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torchvision/datasets/_optical_flow.py", line 13, in <module>
+    from .utils import verify_str_arg
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torchvision/datasets/utils.py", line 21, in <module>
+    import requests
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/requests/__init__.py", line 43, in <module>
+    import urllib3
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/urllib3/__init__.py", line 42, in <module>
+    raise ImportError(
+ImportError: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'OpenSSL 1.0.2k-fips  26 Jan 2017'. See: https://github.com/urllib3/urllib3/issues/2168

@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/transformers/modeling_utils.py", line 533, in load_state_dict
+    return torch.load(
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torch/serialization.py", line 713, in load
+    return _legacy_load(opened_file, map_location, pickle_module, **pickle_load_args)
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/torch/serialization.py", line 920, in _legacy_load
+    magic_number = pickle_module.load(f, **pickle_load_args)
+_pickle.UnpicklingError: invalid load key, 'v'.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "pretrain.py", line 85, in <module>
+    bert = BertModel.from_pretrained("../pretrained_models/prot_bert_bfd/")
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/transformers/modeling_utils.py", line 3481, in from_pretrained
+    state_dict = load_state_dict(resolved_archive_file)
+  File "/home/kkyamada/SiameseCPP/.venv/lib/python3.8/site-packages/transformers/modeling_utils.py", line 543, in load_state_dict
+    raise OSError(
+OSError: You seem to have cloned a repository without having git-lfs installed. Please install git-lfs and run `git lfs install` followed by `git lfs pull` in the folder you cloned.

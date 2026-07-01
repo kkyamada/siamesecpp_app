@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "pretrain.py", line 92, in <module>
+    test_data, test_label, test_seq = genData("../SiameseCPP/dataset/tmp_test.csv", 63)
+  File "pretrain.py", line 40, in genData
+    pep, label = pep.split(",")
+ValueError: not enough values to unpack (expected 2, got 1)
+Traceback (most recent call last):
+  File "predict.py", line 150, in <module>
+    test_data, test_label, test_seq = genData("../SiameseCPP/dataset/tmp_test.csv", 63)
+  File "predict.py", line 40, in genData
+    pep, label = pep.split(",")
+ValueError: not enough values to unpack (expected 2, got 1)
